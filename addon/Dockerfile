@@ -5,7 +5,7 @@ ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
 ####################################################################################################
 ## Builder
 ####################################################################################################
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS builder
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS builder
 ARG TARGETPLATFORM
 
 RUN case "$TARGETPLATFORM" in \
